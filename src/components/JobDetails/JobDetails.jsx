@@ -43,7 +43,7 @@
 //       formData.append('job', job._id);
 //       formData.append('applicant', user.userId);
 //       console.log(job._id, user.userId);
-//       const response = await fetch('http://localhost:3000/api/applications/apply', {
+//       const response = await fetch('https://jobportalbackend-oc82.onrender.com/api/applications/apply', {
 //         method: 'POST',
 //         body: formData
 //       });
@@ -363,7 +363,7 @@ const JobDetails = ({ job, onBack, onApply, isApplied, user, onJobUpdated, onJob
       formData.append('job', job._id);
       formData.append('applicant', user.userId);
 
-      const response = await fetch('http://localhost:3000/api/applications/apply', {
+      const response = await fetch('https://jobportalbackend-oc82.onrender.com/api/applications/apply', {
         method: 'POST',
         body: formData
       });
@@ -382,7 +382,7 @@ const JobDetails = ({ job, onBack, onApply, isApplied, user, onJobUpdated, onJob
   const handleDelete = async () => {
     if (window.confirm('Are you sure you want to delete this job?')) {
       try {
-        const res = await fetch(`http://localhost:3000/api/jobs/${job._id}`, {
+        const res = await fetch(`https://jobportalbackend-oc82.onrender.com/api/jobs/${job._id}`, {
           method: 'DELETE'
         });
         if (!res.ok) throw new Error('Failed to delete job');

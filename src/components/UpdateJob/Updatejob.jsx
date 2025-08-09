@@ -33,7 +33,7 @@ const UpdateJobModal = ({ job, open, onClose, onUpdate }) => {
 
     try {
       // You may need to adjust the endpoint if your prefix is /api/jobs/:id  
-      const response = await fetch(`http://localhost:3000/api/jobs/${job._id}`, {
+      const response = await fetch(`https://jobportalbackend-oc82.onrender.com/api/jobs/${job._id}`, {
         method: 'PUT',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify(formState)

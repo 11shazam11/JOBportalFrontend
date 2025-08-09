@@ -104,7 +104,7 @@ function App() {
     async function fetchInitialJobs() {
       let jobs = [];
       try{
-        const response = await fetch("http://localhost:3000/api/jobs");
+        const response = await fetch("https://jobportalbackend-oc82.onrender.com/api/jobs");
         const data = await response.json();
         jobs = data;
       }catch(error){
